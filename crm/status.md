@@ -104,6 +104,7 @@
 | «Откуда узнали» (рекламный источник сделки), канал «Визит в салон», отчёт (О-1) | выпущено (`cms` 6.4.9.84, `cms-seo` 3.1.0.5, `cms-module-form2` 3.0.2.13, `cms-mcp` 1.0.23) и выложено на skeeks.com 05.11.2026; решение 05.11.2026 | [lead-sources.md](lead-sources.md) |
 | ИИ-3. Разбор базы | рабочая сессия, ждёт решения о персональных данных | [ai.md](ai.md) |
 | У1–У3. Сделка как услуга: доступы, задачи, интерфейс | выложено | [deal-as-service.md](deal-as-service.md) |
+| Фильтр «Доступны сотруднику» во всех списках услуг (услуги клиентов, сайты, VPS, DNS, SSL, продвижение, товарные базы; платежи — на общей реализации) | выпущено (`cms` 6.4.9.93, `cms-shop` 3.2.7.49, `cms-hosting` 2.9.6) и выложено на skeeks.com 29.11.2026; в «Доменах» — с выпуском регистрации доменов; решение 29.11.2026 | [crm-access-levels.md умения](https://github.com/skeeks-cms/skeeks-cms-package-development/blob/master/references/crm-access-levels.md) |
 | У4a. Уведомления сотрудникам | выложено; не проверена настоящая доставка в MAX и Telegram | [notifications.md](notifications.md) |
 | У4b. Уведомления клиентам, У5. Кабинет клиента | не начато | [deal-as-service.md](deal-as-service.md) |
 | П1. Инвентаризация и договор связей | сделано | [links-contract.md](links-contract.md), [p1-inventory.md](p1-inventory.md) |
