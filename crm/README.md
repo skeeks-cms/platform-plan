@@ -40,7 +40,7 @@
 | [lead-sources.md](lead-sources.md) | «Откуда узнали»: рекламный источник сделки, канал «Визит в салон», отчёт |
 | [ai.md](ai.md) | ИИ: этап 8, разбор базы и личные предложения |
 | [ai-technical.md](ai-technical.md) | Технический проект SkeekS AI, состав пакетов и первый сценарий |
-| [contracts.md](contracts.md) | Договоры с компаниями в CRM (замысел) |
+| [contracts.md](contracts.md) | Договоры в CRM: сущность или вид документа, подпись и ЭДО (замысел) |
 | [base-site-lightening.md](base-site-lightening.md) | Облегчение базового сайта (направление на будущее) |
 
 Решения владельца по датам — [../decisions/README.md](../decisions/README.md).
