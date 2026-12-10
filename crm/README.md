@@ -41,6 +41,7 @@
 | [ai.md](ai.md) | ИИ: этап 8, разбор базы и личные предложения |
 | [ai-technical.md](ai-technical.md) | Технический проект SkeekS AI, состав пакетов и первый сценарий |
 | [contracts.md](contracts.md) | Договоры в CRM: сущность или вид документа, подпись и ЭДО (замысел) |
+| [contracts-technical.md](contracts-technical.md) | Договоры: технический проект Д1 — таблицы, экраны, доступ, счета и документы, API, шаги |
 | [base-site-lightening.md](base-site-lightening.md) | Облегчение базового сайта (направление на будущее) |
 
 Решения владельца по датам — [../decisions/README.md](../decisions/README.md).
