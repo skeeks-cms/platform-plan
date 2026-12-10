@@ -42,6 +42,7 @@
 | [ai-technical.md](ai-technical.md) | Технический проект SkeekS AI, состав пакетов и первый сценарий |
 | [contracts.md](contracts.md) | Договоры в CRM: сущность или вид документа, подпись и ЭДО (замысел) |
 | [contracts-technical.md](contracts-technical.md) | Договоры: технический проект Д1 — таблицы, экраны, доступ, счета и документы, API, шаги |
+| [contracts-technical-d2.md](contracts-technical-d2.md) | Договоры: технический проект Д2 — шаблоны DOCX, метки, генерация, нумерация, отправка на подпись |
 | [base-site-lightening.md](base-site-lightening.md) | Облегчение базового сайта (направление на будущее) |
 
 Решения владельца по датам — [../decisions/README.md](../decisions/README.md).
