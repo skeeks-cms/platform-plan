@@ -17,6 +17,7 @@
 
 - Ceramic3D — отдельное решение платформы (свой пакет): публикуется в каталоге решений и ставится на сайт пилота; без правки других пакетов. [shop/ceramic3d.md](../shop/ceramic3d.md)
 - Ceramic3D: ключ API пока задаётся в админке, в настройках компонента решения; хранение ключа — открытый вопрос до публикации. [shop/ceramic3d.md](../shop/ceramic3d.md)
+- Ceramic3D: пакет `skeeks/cms-ceramic3d`; ключ API хранится зашифрованным — свой секрет сайта, иначе ключ, выведенный из `cookieValidationKey` (HKDF «cms-ceramic3d»), чтобы решение работало без правки конфигурации. [shop/ceramic3d.md](../shop/ceramic3d.md)
 - Ceramic3D: проект — элемент контента вида «Готовые проекты» с таблицами пакета по образцу `shop_product`. [shop/ceramic3d.md](../shop/ceramic3d.md)
 
 ## 2026-12-10
