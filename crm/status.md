@@ -166,7 +166,7 @@ CRM, а не на MCP сайта, любая запись ждёт кнопки 
 | Схемы инструментов REST/MCP: коды статусов задач в `cms_task_list`/`cms_task_stats`, описания полей раздела в `cms_tree_update`, `edit_url` раздела в `cms_tree_get` | выпущено (`cms-mcp` 1.0.26) и выложено на skeeks.com 30.11.2026 | [ai.md](ai.md) |
 | У4a. Уведомления сотрудникам | выложено; не проверена настоящая доставка в MAX и Telegram | [notifications.md](notifications.md) |
 | У4b. Уведомления клиентам, У5. Кабинет клиента | не начато | [deal-as-service.md](deal-as-service.md) |
-| УС. Уведомления с сайтов клиентов через бота «SkeekS Уведомления» | не начато: замысел записан 25.12.2026 | [site-notifications.md](site-notifications.md) |
+| УС. Уведомления с сайтов клиентов через бота «SkeekS Уведомления» | ждёт решения: замысел и проект пилота записаны 25.12.2026, код не начат | [site-notifications.md](site-notifications.md) |
 | П1. Инвентаризация и договор связей | сделано | [links-contract.md](links-contract.md), [p1-inventory.md](p1-inventory.md) |
 | П2а–П2д, П5 | выложено 30.10.2026 | [links-contract.md](links-contract.md) |
 | П2г-1б. Сделка вручную только с клиентом, данные обращения только для чтения | выпущено 30.10.2026: cms 6.4.9.79, cms-mcp 1.0.21, cms-communication 1.19.7; на skeeks.com | [links-contract.md](links-contract.md) |

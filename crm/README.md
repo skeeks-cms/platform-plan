@@ -37,6 +37,7 @@
 | [tasks.md](tasks.md) | Задачи: начало всегда, виды «Сроки», календарь, Гант, напоминания (Т-А…Т-Д) |
 | [notifications.md](notifications.md) | Единый механизм уведомлений сотрудникам и клиентам (У4) |
 | [site-notifications.md](site-notifications.md) | Уведомления с сайтов клиентов в MAX и Telegram через бота студии (УС-0…УС-4) |
+| [site-notifications-technical.md](site-notifications-technical.md) | Уведомления с сайтов: технический проект пилота — таблицы, приём событий, пакет сайта, экраны |
 | [proposals.md](proposals.md) | Предложения: КП и Презентации (этап 3) |
 | [lead-sources.md](lead-sources.md) | «Откуда узнали»: рекламный источник сделки, канал «Визит в салон», отчёт |
 | [ai.md](ai.md) | ИИ: этап 8, разбор базы и личные предложения |
