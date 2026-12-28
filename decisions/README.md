@@ -15,6 +15,7 @@
 
 ## 2026-12-28
 
+- SkeekS AI на сайтах клиентов: ставится только `cms-ai-client`, сервис с юнитами остаётся на skeeks.com; работа отложена ([crm/ai-client.md](../crm/ai-client.md), К3).
 - Помощник в разговоре со временем появится на всех сайтах продуктов SkeekS; сейчас отделяем общий разговор от сценария «сайт» ([hosting/skeeks-site.md](../hosting/skeeks-site.md), решение 30).
 - Сайты через API: параметра `layout` у блока нет, вид списка целиком задаёт шаблон; карта и выбор по полю — готовые части ([sites/technical.md](../sites/technical.md), раздел 5).
 - «SkeekS Сайт» выносится из общих пакетов в отдельный, только для skeeks.com ([hosting/skeeks-site.md](../hosting/skeeks-site.md), решение 29).
