@@ -64,7 +64,7 @@
 **Главная.** Восемь популярных товаров слайдером, десять популярных коллекций, разделы из выбранного подраздела, форма.
 
 ```html
-<sx-block type="product" sort="popular" limit="8" view="card" layout="slider"></sx-block>
+<sx-block type="product" sort="popular" limit="8" view="card-slider"></sx-block>
 <sx-block type="collection" sort="popular" limit="10" view="collection-card"></sx-block>
 <sx-block type="section" parent="plitka" limit="6" view="section-card"></sx-block>
 <sx-block type="form" form="callback"></sx-block>
