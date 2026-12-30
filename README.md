@@ -69,7 +69,18 @@
 | [`cms-oauth2-server`](https://github.com/skeeks-cms/cms-oauth2-server) | OAuth-вход внешних клиентов |
 | [`cms-mailer`](https://github.com/skeeks-cms/cms-mailer) | Системная почта сайта |
 | [`cms-mobile`](https://github.com/skeeks-cms/cms-mobile) | Мобильное приложение, push |
-| `cms-ai` (план) | Языковые модели, уровни самостоятельности, журнал решений ИИ |
+
+**SkeekS AI**
+
+| Пакет | За что отвечает |
+|---|---|
+| [`cms-ai`](https://github.com/skeeks-cms/cms-ai) | Языковые модели, уровни самостоятельности, журнал решений ИИ |
+| [`cms-ai-service`](https://github.com/skeeks-cms/cms-ai-service) | Сервис на стороне CRM: проекты, поручения, услуги, юниты, список серверов |
+| [`cms-ai-client`](https://github.com/skeeks-cms/cms-ai-client) | Окно чата на сайтах |
+| [`skeeks-ai-runner`](https://github.com/skeeks-cms/skeeks-ai-runner) | Исполнитель: выполняет поручения на своём сервере, серверов может быть много |
+| `skeeks-ai-gateway` (закрытый репозиторий) | Шлюз моделей: ключи поставщиков, пределы и учёт расхода для всех серверов |
+
+Как они связаны, что готово и что дальше — [SkeekS AI на нескольких серверах](crm/ai-servers.md).
 
 **Магазин, услуги, формы**
 
